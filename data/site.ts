@@ -96,7 +96,7 @@ export const projects: Project[] = [
       "Fast search and playback",
     ],
     stack: ["HTML", "CSS", "JavaScript"],
-    demo: "awit-project-website.vercel.app",
+    demo: "https://awit-project-website.vercel.app/",
     code: "https://github.com/its-rashi/Awit",
   },
   {
@@ -114,7 +114,7 @@ export const projects: Project[] = [
     ],
     stack: ["Java"],
     demo: "",
-    code: "https://github.com/yourname/local-market",
+    code: "https://github.com/its-rashi/SmartFX.git",
   },
 ];
 

@@ -40,7 +40,7 @@ export default function About() {
               Get in touch
             </a>
             <a href={profile.resume} download className="btn">
-              Download resume
+              View Resume
             </a>
           </div>
           <Socials />

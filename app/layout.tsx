@@ -4,6 +4,7 @@ import { Barlow, Barlow_Condensed } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Socials from "@/components/Socials";
 import { profile } from "@/data/site";
+// @ts-ignore -- Next.js handles global CSS imports at build time.
 import "./globals.css";
 
 const display = Barlow_Condensed({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-display", display: "swap" });

@@ -26,7 +26,7 @@ export default function Navbar() {
           {links.map((l) => (
             <Link key={l.href} href={l.href} aria-current={pathname === l.href ? "page" : undefined}>{l.label}</Link>
           ))}
-          <a href={`mailto:${profile.email}`} className="btn primary nav-cta">Hire me</a>
+          <a href="/#contact" className="btn primary nav-cta">Hire me</a>
         </nav>
       </div>
     </header>

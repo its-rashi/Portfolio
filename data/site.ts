@@ -105,7 +105,7 @@ export const projects: Project[] = [
     year: "2026",
     type: "Currency Converter",
     summary:
-      "An online storefront for local sellers with inventory tracking and simple checkout.",
+      "A simple currency converter that allows users to convert between different currencies with real-time exchange rates.",
     role: "Front-end development",
     highlights: [
       "Static currency conversion",

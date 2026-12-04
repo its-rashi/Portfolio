@@ -24,7 +24,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <footer className="footer wrap">
           <span>© {new Date().getFullYear()} {profile.name}</span>
           <Socials />
-          <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href="/#contact">Contact me</a>
         </footer>
       </body>
     </html>

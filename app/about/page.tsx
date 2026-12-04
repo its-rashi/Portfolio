@@ -32,7 +32,7 @@ export default function About() {
           <p></p>
           <p></p>
           <div className="actions">
-            <a href={`mailto:${profile.email}`} className="btn primary">
+            <a href="/#contact" className="btn primary">
               Get in touch
             </a>
             <a href={profile.resume} className="btn">

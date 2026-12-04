@@ -91,12 +91,63 @@ export default function Home() {
         </div>
       </div>
 
-      <section className="wrap block">
-        <div className="cta">
-          <h2>Let’s build something great.</h2>
-          <a href={`mailto:${profile.email}`} className="btn dark">
-            Start a project
-          </a>
+      <section className="wrap block" id="contact">
+        <div className="contact">
+          <div className="contact-copy">
+            <p className="eyebrow">Contact</p>
+            <h2 className="h2">Let’s build something great.</h2>
+            <p>
+              Have a project in mind? Send me a message and I’ll get back to
+              you.
+            </p>
+          </div>
+          <form
+            className="contact-form"
+            action={`https://formsubmit.co/${profile.email}`}
+            method="POST"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="New message from your portfolio"
+            />
+            <input type="hidden" name="_template" value="table" />
+            <div className="form-field">
+              <label htmlFor="contact-name">Name</label>
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                autoComplete="name"
+                maxLength={100}
+                required
+              />
+            </div>
+            <div className="form-field">
+              <label htmlFor="contact-email">Email</label>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                autoComplete="email"
+                maxLength={254}
+                required
+              />
+            </div>
+            <div className="form-field">
+              <label htmlFor="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows={6}
+                maxLength={5000}
+                required
+              />
+            </div>
+            <button type="submit" className="btn primary">
+              Send message
+            </button>
+          </form>
         </div>
       </section>
     </>
